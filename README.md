@@ -10,9 +10,10 @@ I'm a software developer based in **São Paulo, Brazil** with **5+ years of expe
 - 💼 **5+ years of experience** working with enterprise web systems, SPAs, API integration, and SQL databases.
 - 🤖 **Building with AI:** Exploring Generative AI, LLMs, and AI Agents integrated into real software workflows.
 - 💻 **Active Portfolio Projects:**
+  - **WebPilot AI:** AI-powered web automation and structured data extraction using Python, Playwright, FastAPI and Gemini, PostgreSQL, Docker, Redis, React + Vite + TypeScript dashboard.
   - **MyFintech:** Full-stack banking MVP with simulated ACID Pix transfers and AI-powered Pix risk analysis (C# / .NET, React, Vite, SQL Server, Docker).
   - **nl2sql-agent:** Natural Language to SQL AI Agent built with Python, DuckDB, Google Gemini, AST SQL validation guardrails, and Docker.
-  - **firstAgent:** C# / .NET console AI Agent integrated with Google Gemini API to review code from GitHub repositories.
+  - **RevuNetAI:** C# / .NET console AI Agent integrated with Google Gemini API to review code from GitHub repositories.
 - 🤝 **Open Source:** Collaborator at [Opensource Courses](https://web-opensources-courses.vercel.app)
 - 💬 **Ask me about:** React, TypeScript, API integration, SQL, AI workflows, Python — or books, epic fantasy, anime, movies, and video games!
 
